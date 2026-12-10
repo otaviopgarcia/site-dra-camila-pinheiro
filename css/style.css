@@ -29,3 +29,15 @@ h2{font-size:clamp(30px,4vw,42px);margin-bottom:36px}
 footer{text-align:center;padding:40px 5vw;border-top:1px solid var(--ln);color:var(--mu);font-size:13px}
 @media(max-width:980px){.grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:520px){.grid{grid-template-columns:1fr}}
 @media(max-width:760px){.ba,.about{grid-template-columns:1fr;gap:32px}.about .ph{order:-1;max-width:340px}section{padding:56px 6vw}nav{gap:16px}}
+
+.piercing-link{display:table;margin:18px auto 0;color:#76571d;text-underline-offset:4px}
+.piercing{max-width:none;background:var(--bg2);border-block:1px solid var(--ln)}
+.piercing-inner{max-width:980px;margin:0 auto}
+.piercing .eyebrow{color:#76571d}
+.piercing h2{font-size:clamp(42px,6vw,68px);margin-bottom:14px}
+.piercing p{max-width:530px;margin:0 0 30px;color:var(--mu)}
+.piercing-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:26px}
+.piercing-gallery a{display:block;background:var(--bg);border:1px solid var(--ln);padding:6px}
+.piercing-gallery img{display:block;width:100%;aspect-ratio:1;object-fit:contain}
+.piercing .btn{background:#76571d}
+@media(max-width:560px){.piercing-gallery{grid-template-columns:1fr 1fr;gap:8px}.piercing-gallery a:first-child{grid-column:1/-1}}
